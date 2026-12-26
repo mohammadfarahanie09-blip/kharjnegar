@@ -1,0 +1,14 @@
+{
+  "name": "kharjnegar",
+  "version": "2.0.0",
+  "description": "خرج‌نگار - مدیریت هوشمند مخارج روزانه | Cloudflare Workers PWA",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}
